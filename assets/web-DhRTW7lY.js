@@ -1,0 +1,1 @@
+import{n as e,r as t,t as n}from"./index-N1CKjf91.js";var r=class extends t{async processImage(e){throw this.createUnimplementedException()}createUnimplementedException(){return new n(`This method is not implemented on web.`,e.Unimplemented)}};export{r as TextRecognitionWeb};
