@@ -1,0 +1,1 @@
+import{r as e}from"./index-D4qnA2o8.js";var t=class extends e{async getPluginVersion(){return{version:`web`}}};export{t as CapacitorShareTargetWeb};
