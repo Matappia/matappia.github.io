@@ -1,0 +1,1 @@
+var e=`/assets/FoxitSymbol-BVtbc20u.pfb`;export{e as default};

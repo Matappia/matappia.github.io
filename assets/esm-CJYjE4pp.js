@@ -1,0 +1,2 @@
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["assets/web-DsXwFgLb.js","assets/index-BDMVL8qN.js","assets/index-9g5BTcQY.css"])))=>i.map(i=>d[i]);
+import{a as e,o as t}from"./index-BDMVL8qN.js";var n;(function(e){e.Latin=`LATIN`,e.Chinese=`CHINESE`,e.Devanagari=`DEVANAGARI`,e.Japanese=`JAPANESE`,e.Korean=`KOREAN`})(n||={});var r=e(`TextRecognition`,{web:()=>t(()=>import(`./web-DsXwFgLb.js`).then(e=>new e.TextRecognitionWeb),__vite__mapDeps([0,1,2]))});export{r as TextRecognition};
